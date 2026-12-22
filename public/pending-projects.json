@@ -1437,40 +1437,6 @@
     "checkedAt": "2026-09-20T23:39:29.763Z"
   },
   {
-    "projectName": "bilingual-app",
-    "description": "docsフォルダのみが残る企画。",
-    "urls": [],
-    "reasoning": "フォルダ内に docs のみでソースコードが無い（2026-09-20 確認）。",
-    "confidence": "high",
-    "status": "lost",
-    "techStack": [],
-    "localFolder": "~/Documents/プロジェクト/ユーティリティ/bilingual-app",
-    "lastUpdated": "2026-03-14T09:31:11.150Z",
-    "dateSource": "file",
-    "commitCount": 0,
-    "recentCommits": 0,
-    "activityScore": 20,
-    "checkedAt": "2026-09-20T23:39:29.763Z"
-  },
-  {
-    "projectName": "ClipStock",
-    "description": "クリップボード履歴マネージャー（Electron）。起動: デスクトップのClipStock.commandをダブルクリック",
-    "urls": [],
-    "reasoning": "ローカルに node_modules と package-lock.json のみ残存し、ソースコードが無い（2026-09-20 確認）。記録として残す。",
-    "confidence": "high",
-    "status": "lost",
-    "localFolder": "~/Documents/プロジェクト/ユーティリティ/clipstock_v2",
-    "techStack": [
-      "Electron"
-    ],
-    "lastUpdated": "2026-03-06T08:11:01.064Z",
-    "dateSource": "file",
-    "commitCount": 0,
-    "recentCommits": 0,
-    "activityScore": 19,
-    "checkedAt": "2026-09-20T23:39:29.763Z"
-  },
-  {
     "projectName": "Osoto Tenki (おそと天気)",
     "description": "天気を「で、どうすればいいの？」という行動指針に変換し、通知を提供するアプリ。",
     "urls": [
@@ -2448,29 +2414,6 @@
     "commitCount": 0,
     "recentCommits": 0,
     "activityScore": 9,
-    "checkedAt": "2026-09-20T23:39:29.763Z"
-  },
-  {
-    "projectName": "Knowledge Base",
-    "description": "ナレッジベースに関するHTMLアプリ。",
-    "urls": [
-      {
-        "url": "file:///Users/kajiyamajunichi/Desktop/knowledge-base.html",
-        "role": "ローカルファイル"
-      }
-    ],
-    "reasoning": "ローカルフォルダ ~/code/260206ナレッジベース は空。参照先の ~/Desktop/knowledge-base.html も存在しない（2026-09-20 確認）。記録として残す。",
-    "confidence": "high",
-    "status": "lost",
-    "techStack": [
-      "HTML"
-    ],
-    "localFolder": "~/code/260206ナレッジベース",
-    "lastUpdated": null,
-    "dateSource": "none",
-    "commitCount": 0,
-    "recentCommits": 0,
-    "activityScore": 0,
     "checkedAt": "2026-09-20T23:39:29.763Z"
   }
 ]
